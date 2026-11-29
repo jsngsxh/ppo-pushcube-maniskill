@@ -1,10 +1,13 @@
 # 基于 PPO 的机械臂推块策略训练
 
+<p align="center">
+  <img src="results/replays/ppo-push-demo.gif" alt="Panda 机械臂把蓝色方块推入红色目标区，并保持到仿真回合结束" width="480">
+</p>
+<p align="center">推进奖励策略实录 · ManiSkill PushCube-v1</p>
+
 在 ManiSkill 的 `PushCube-v1` 中训练 Panda 机械臂，把方块推到桌面目标区。本项目使用仿真器的 35 维状态向量和 8 维连续动作，在本机 RTX 5060 Laptop 上运行。
 
 PPO 训练代码基于 [WeiHanTu/robotic-manipulation-rl](https://github.com/WeiHanTu/robotic-manipulation-rl/tree/e9743dd4b3fed69dfe09e7403f443e4b4a57a021)，原始许可证见 `LICENSE`。本项目采用 ManiSkill 自带的单方块任务，修正了并行评测里对已完成回合的计数，并区分成功终止与步数截断的价值估计。最终对照使用单独的配对评测脚本。
-
-![三种子奖励对照图](results/figures/reward-ablation.png)
 
 推进奖励在 3 个训练种子上将平均末步成功率从 **17.3%** 提高到 **48.0%**。每个种子使用同一批 50 个留出仿真场景。曾成功推入目标区的比例在其中一个种子下降，详细结果见下文。
 
@@ -92,6 +95,8 @@ done
 ```
 
 ### 三个训练种子的最终结果
+
+![三种子奖励对照图](results/figures/reward-ablation.png)
 
 | 训练种子 | 曾进入目标区（原奖励 → 推进奖励） | 最后一步仍在目标区（原奖励 → 推进奖励） |
 |---|---:|---:|
