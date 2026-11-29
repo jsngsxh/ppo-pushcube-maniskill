@@ -1,0 +1,1020 @@
+{
+  "baseline": {
+    "checkpoint": "runs/reward-original-seed1/final_ckpt.pt",
+    "batch_seed": 30001,
+    "n_episodes": 50,
+    "n_successful": 14,
+    "mean_return": 12.338088035583496,
+    "episodes": [
+      {
+        "scenario_index": 0,
+        "success": false,
+        "first_success_step": null,
+        "return": 10.548296928405762,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02633119747042656,
+        "max_goal_progress_m": 0.1585380584001541
+      },
+      {
+        "scenario_index": 1,
+        "success": true,
+        "first_success_step": 20,
+        "return": 30.689071655273438,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.03366512432694435,
+        "max_goal_progress_m": 0.1625244915485382
+      },
+      {
+        "scenario_index": 2,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.341820240020752,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.0262814462184906,
+        "max_goal_progress_m": 0.00458739697933197
+      },
+      {
+        "scenario_index": 3,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.447090148925781,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02146500162780285,
+        "max_goal_progress_m": 0.003992214798927307
+      },
+      {
+        "scenario_index": 4,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.898240089416504,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.021643999963998795,
+        "max_goal_progress_m": 0.01887458562850952
+      },
+      {
+        "scenario_index": 5,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.243499755859375,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.021387355402112007,
+        "max_goal_progress_m": 0.011135727167129517
+      },
+      {
+        "scenario_index": 6,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.343424320220947,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02675565332174301,
+        "max_goal_progress_m": 0.0031585395336151123
+      },
+      {
+        "scenario_index": 7,
+        "success": true,
+        "first_success_step": 15,
+        "return": 36.72499465942383,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.0026509063318371773,
+        "max_goal_progress_m": 0.16248688101768494
+      },
+      {
+        "scenario_index": 8,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.4216179847717285,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.027834700420498848,
+        "max_goal_progress_m": 0.003412008285522461
+      },
+      {
+        "scenario_index": 9,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.148564338684082,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.017998699098825455,
+        "max_goal_progress_m": 0.04073217511177063
+      },
+      {
+        "scenario_index": 10,
+        "success": true,
+        "first_success_step": 17,
+        "return": 17.518844604492188,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.018533380702137947,
+        "max_goal_progress_m": 0.13036318123340607
+      },
+      {
+        "scenario_index": 11,
+        "success": true,
+        "first_success_step": 18,
+        "return": 21.14707374572754,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.024018434807658195,
+        "max_goal_progress_m": 0.13429056107997894
+      },
+      {
+        "scenario_index": 12,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.641967296600342,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.0245395265519619,
+        "max_goal_progress_m": 0.006076619029045105
+      },
+      {
+        "scenario_index": 13,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.8129682540893555,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.022365368902683258,
+        "max_goal_progress_m": 0.0073303282260894775
+      },
+      {
+        "scenario_index": 14,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.625436782836914,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.04732188954949379,
+        "max_goal_progress_m": 0.00907270610332489
+      },
+      {
+        "scenario_index": 15,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.10462474822998,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.020980438217520714,
+        "max_goal_progress_m": 0.023835331201553345
+      },
+      {
+        "scenario_index": 16,
+        "success": false,
+        "first_success_step": null,
+        "return": 9.767157554626465,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.027303162962198257,
+        "max_goal_progress_m": 0.09009259194135666
+      },
+      {
+        "scenario_index": 17,
+        "success": true,
+        "first_success_step": 18,
+        "return": 36.10400390625,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.02916458435356617,
+        "max_goal_progress_m": 0.14679822325706482
+      },
+      {
+        "scenario_index": 18,
+        "success": false,
+        "first_success_step": null,
+        "return": 9.741650581359863,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.026444684714078903,
+        "max_goal_progress_m": 0.08996719866991043
+      },
+      {
+        "scenario_index": 19,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.711925029754639,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02858716994524002,
+        "max_goal_progress_m": 0.0031622201204299927
+      },
+      {
+        "scenario_index": 20,
+        "success": true,
+        "first_success_step": 18,
+        "return": 15.90180492401123,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.025382226333022118,
+        "max_goal_progress_m": 0.13676777482032776
+      },
+      {
+        "scenario_index": 21,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.387944221496582,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.01745040901005268,
+        "max_goal_progress_m": 0.02238619327545166
+      },
+      {
+        "scenario_index": 22,
+        "success": true,
+        "first_success_step": 18,
+        "return": 13.175238609313965,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.015911661088466644,
+        "max_goal_progress_m": 0.13717415928840637
+      },
+      {
+        "scenario_index": 23,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.405501842498779,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02553306706249714,
+        "max_goal_progress_m": 0.004003837704658508
+      },
+      {
+        "scenario_index": 24,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.577659606933594,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.025192316621541977,
+        "max_goal_progress_m": 0.00457492470741272
+      },
+      {
+        "scenario_index": 25,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.526784420013428,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02168625220656395,
+        "max_goal_progress_m": 0.01424911618232727
+      },
+      {
+        "scenario_index": 26,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.627824306488037,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02246159315109253,
+        "max_goal_progress_m": 0.004462078213691711
+      },
+      {
+        "scenario_index": 27,
+        "success": true,
+        "first_success_step": 21,
+        "return": 14.873090744018555,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02479674480855465,
+        "max_goal_progress_m": 0.11755742877721786
+      },
+      {
+        "scenario_index": 28,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.653310775756836,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.023044340312480927,
+        "max_goal_progress_m": 0.00677315890789032
+      },
+      {
+        "scenario_index": 29,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.36659574508667,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.028362954035401344,
+        "max_goal_progress_m": 0.014372304081916809
+      },
+      {
+        "scenario_index": 30,
+        "success": true,
+        "first_success_step": 15,
+        "return": 22.03143882751465,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.005910414271056652,
+        "max_goal_progress_m": 0.11129070073366165
+      },
+      {
+        "scenario_index": 31,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.023384094238281,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.028058629482984543,
+        "max_goal_progress_m": 0.0032228827476501465
+      },
+      {
+        "scenario_index": 32,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.593799114227295,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.025476554408669472,
+        "max_goal_progress_m": 0.005297496914863586
+      },
+      {
+        "scenario_index": 33,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.4289422035217285,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.023712756112217903,
+        "max_goal_progress_m": 0.004154890775680542
+      },
+      {
+        "scenario_index": 34,
+        "success": false,
+        "first_success_step": null,
+        "return": 9.702020645141602,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.03925468027591705,
+        "max_goal_progress_m": 0.08901891857385635
+      },
+      {
+        "scenario_index": 35,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.114291667938232,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02742517925798893,
+        "max_goal_progress_m": 0.0025501251220703125
+      },
+      {
+        "scenario_index": 36,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.357065200805664,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.026774844154715538,
+        "max_goal_progress_m": 0.0032145828008651733
+      },
+      {
+        "scenario_index": 37,
+        "success": true,
+        "first_success_step": 21,
+        "return": 18.287063598632812,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.022624272853136063,
+        "max_goal_progress_m": 0.14041656255722046
+      },
+      {
+        "scenario_index": 38,
+        "success": true,
+        "first_success_step": 18,
+        "return": 33.826438903808594,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.03506755083799362,
+        "max_goal_progress_m": 0.16836658120155334
+      },
+      {
+        "scenario_index": 39,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.770402908325195,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.023653479292988777,
+        "max_goal_progress_m": 0.00591886043548584
+      },
+      {
+        "scenario_index": 40,
+        "success": true,
+        "first_success_step": 22,
+        "return": 32.847930908203125,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.032419826835393906,
+        "max_goal_progress_m": 0.13081714510917664
+      },
+      {
+        "scenario_index": 41,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.037871360778809,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.022518521174788475,
+        "max_goal_progress_m": 0.008222311735153198
+      },
+      {
+        "scenario_index": 42,
+        "success": false,
+        "first_success_step": null,
+        "return": 10.070272445678711,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.022874247282743454,
+        "max_goal_progress_m": 0.10337584465742111
+      },
+      {
+        "scenario_index": 43,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.939809322357178,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.022932250052690506,
+        "max_goal_progress_m": 0.007360368967056274
+      },
+      {
+        "scenario_index": 44,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.399229526519775,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.025574395433068275,
+        "max_goal_progress_m": 0.004273325204849243
+      },
+      {
+        "scenario_index": 45,
+        "success": false,
+        "first_success_step": null,
+        "return": 12.459832191467285,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.00818092841655016,
+        "max_goal_progress_m": 0.0853080078959465
+      },
+      {
+        "scenario_index": 46,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.571065425872803,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.026027387008070946,
+        "max_goal_progress_m": 0.005373969674110413
+      },
+      {
+        "scenario_index": 47,
+        "success": true,
+        "first_success_step": 23,
+        "return": 13.827417373657227,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.029561465606093407,
+        "max_goal_progress_m": 0.10709930211305618
+      },
+      {
+        "scenario_index": 48,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.243341445922852,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.024422934278845787,
+        "max_goal_progress_m": 0.006615683436393738
+      },
+      {
+        "scenario_index": 49,
+        "success": true,
+        "first_success_step": 19,
+        "return": 15.894803047180176,
+        "outcome": "success_then_left",
+        "success_at_end": false,
+        "min_push_distance_m": 0.0189384613186121,
+        "max_goal_progress_m": 0.12741392850875854
+      }
+    ]
+  },
+  "entropy": {
+    "checkpoint": "runs/reward-progress-seed1/final_ckpt.pt",
+    "batch_seed": 30001,
+    "n_episodes": 50,
+    "n_successful": 24,
+    "mean_return": 18.131364822387695,
+    "episodes": [
+      {
+        "scenario_index": 0,
+        "success": false,
+        "first_success_step": null,
+        "return": 10.167820930480957,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.03127734735608101,
+        "max_goal_progress_m": 0.09558271616697311
+      },
+      {
+        "scenario_index": 1,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.167818069458008,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.04838302358984947,
+        "max_goal_progress_m": 0.011039674282073975
+      },
+      {
+        "scenario_index": 2,
+        "success": true,
+        "first_success_step": 16,
+        "return": 38.12359619140625,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.00611005537211895,
+        "max_goal_progress_m": 0.1649758666753769
+      },
+      {
+        "scenario_index": 3,
+        "success": false,
+        "first_success_step": null,
+        "return": 9.399245262145996,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.039976056665182114,
+        "max_goal_progress_m": 0.04716910421848297
+      },
+      {
+        "scenario_index": 4,
+        "success": false,
+        "first_success_step": null,
+        "return": 10.618374824523926,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02231385000050068,
+        "max_goal_progress_m": 0.09659876674413681
+      },
+      {
+        "scenario_index": 5,
+        "success": true,
+        "first_success_step": 39,
+        "return": 20.98094940185547,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.00405450165271759,
+        "max_goal_progress_m": 0.11740747839212418
+      },
+      {
+        "scenario_index": 6,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.053738594055176,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.022900762036442757,
+        "max_goal_progress_m": 0.03580673038959503
+      },
+      {
+        "scenario_index": 7,
+        "success": false,
+        "first_success_step": null,
+        "return": 10.762677192687988,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.00795524101704359,
+        "max_goal_progress_m": 0.09770645946264267
+      },
+      {
+        "scenario_index": 8,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.712808609008789,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.03605556860566139,
+        "max_goal_progress_m": 0.023794591426849365
+      },
+      {
+        "scenario_index": 9,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.279417991638184,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.036569323390722275,
+        "max_goal_progress_m": 0.016813889145851135
+      },
+      {
+        "scenario_index": 10,
+        "success": true,
+        "first_success_step": 24,
+        "return": 32.43885040283203,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.004227109253406525,
+        "max_goal_progress_m": 0.12466245889663696
+      },
+      {
+        "scenario_index": 11,
+        "success": true,
+        "first_success_step": 27,
+        "return": 30.805814743041992,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.0077076382003724575,
+        "max_goal_progress_m": 0.13494104146957397
+      },
+      {
+        "scenario_index": 12,
+        "success": false,
+        "first_success_step": null,
+        "return": 10.320932388305664,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.0044394987635314465,
+        "max_goal_progress_m": 0.04971127212047577
+      },
+      {
+        "scenario_index": 13,
+        "success": false,
+        "first_success_step": null,
+        "return": 10.363911628723145,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.0031304340809583664,
+        "max_goal_progress_m": 0.0394231379032135
+      },
+      {
+        "scenario_index": 14,
+        "success": false,
+        "first_success_step": null,
+        "return": 6.066595554351807,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.05499862879514694,
+        "max_goal_progress_m": 0.0
+      },
+      {
+        "scenario_index": 15,
+        "success": true,
+        "first_success_step": 48,
+        "return": 14.101696968078613,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.007926746271550655,
+        "max_goal_progress_m": 0.10066527873277664
+      },
+      {
+        "scenario_index": 16,
+        "success": true,
+        "first_success_step": 39,
+        "return": 21.207412719726562,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.007424621377140284,
+        "max_goal_progress_m": 0.10419290512800217
+      },
+      {
+        "scenario_index": 17,
+        "success": true,
+        "first_success_step": 37,
+        "return": 25.80412483215332,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.00563452672213316,
+        "max_goal_progress_m": 0.12842679023742676
+      },
+      {
+        "scenario_index": 18,
+        "success": true,
+        "first_success_step": 28,
+        "return": 29.094749450683594,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.007223501801490784,
+        "max_goal_progress_m": 0.1166277751326561
+      },
+      {
+        "scenario_index": 19,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.725070953369141,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.03812069445848465,
+        "max_goal_progress_m": 0.03415709733963013
+      },
+      {
+        "scenario_index": 20,
+        "success": true,
+        "first_success_step": 39,
+        "return": 24.12281036376953,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.00689548347145319,
+        "max_goal_progress_m": 0.1286773979663849
+      },
+      {
+        "scenario_index": 21,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.505054473876953,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.005263254512101412,
+        "max_goal_progress_m": 0.07972279191017151
+      },
+      {
+        "scenario_index": 22,
+        "success": true,
+        "first_success_step": 40,
+        "return": 23.60854721069336,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.006839514244347811,
+        "max_goal_progress_m": 0.12002365291118622
+      },
+      {
+        "scenario_index": 23,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.801239013671875,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.011677722446620464,
+        "max_goal_progress_m": 0.04015183448791504
+      },
+      {
+        "scenario_index": 24,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.77096700668335,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02892453409731388,
+        "max_goal_progress_m": 0.03810970485210419
+      },
+      {
+        "scenario_index": 25,
+        "success": false,
+        "first_success_step": null,
+        "return": 8.507469177246094,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.028108732774853706,
+        "max_goal_progress_m": 0.03185582160949707
+      },
+      {
+        "scenario_index": 26,
+        "success": true,
+        "first_success_step": 17,
+        "return": 38.10542297363281,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.0037334358785301447,
+        "max_goal_progress_m": 0.15065395832061768
+      },
+      {
+        "scenario_index": 27,
+        "success": true,
+        "first_success_step": 25,
+        "return": 31.705310821533203,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.0075055696070194244,
+        "max_goal_progress_m": 0.11369398236274719
+      },
+      {
+        "scenario_index": 28,
+        "success": true,
+        "first_success_step": 20,
+        "return": 36.1683349609375,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.003066989127546549,
+        "max_goal_progress_m": 0.1368541270494461
+      },
+      {
+        "scenario_index": 29,
+        "success": true,
+        "first_success_step": 31,
+        "return": 28.794921875,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.005959957372397184,
+        "max_goal_progress_m": 0.11696165800094604
+      },
+      {
+        "scenario_index": 30,
+        "success": false,
+        "first_success_step": null,
+        "return": 9.91357135772705,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.005031805019825697,
+        "max_goal_progress_m": 0.042428433895111084
+      },
+      {
+        "scenario_index": 31,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.768199920654297,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.00933133065700531,
+        "max_goal_progress_m": 0.08794113248586655
+      },
+      {
+        "scenario_index": 32,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.593915939331055,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.02804255299270153,
+        "max_goal_progress_m": 0.031017914414405823
+      },
+      {
+        "scenario_index": 33,
+        "success": false,
+        "first_success_step": null,
+        "return": 9.069581985473633,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.010815171524882317,
+        "max_goal_progress_m": 0.0504547655582428
+      },
+      {
+        "scenario_index": 34,
+        "success": false,
+        "first_success_step": null,
+        "return": 6.963938236236572,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.05152786150574684,
+        "max_goal_progress_m": 0.010069102048873901
+      },
+      {
+        "scenario_index": 35,
+        "success": false,
+        "first_success_step": null,
+        "return": 9.322525024414062,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.01609029248356819,
+        "max_goal_progress_m": 0.06498502194881439
+      },
+      {
+        "scenario_index": 36,
+        "success": false,
+        "first_success_step": null,
+        "return": 6.156790733337402,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.03122645616531372,
+        "max_goal_progress_m": 0.021379828453063965
+      },
+      {
+        "scenario_index": 37,
+        "success": true,
+        "first_success_step": 39,
+        "return": 24.211660385131836,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.007704413961619139,
+        "max_goal_progress_m": 0.13119690120220184
+      },
+      {
+        "scenario_index": 38,
+        "success": false,
+        "first_success_step": null,
+        "return": 6.97370719909668,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.044674742966890335,
+        "max_goal_progress_m": 0.010783135890960693
+      },
+      {
+        "scenario_index": 39,
+        "success": false,
+        "first_success_step": null,
+        "return": 9.575088500976562,
+        "outcome": "progressed_but_failed",
+        "success_at_end": false,
+        "min_push_distance_m": 0.007825850509107113,
+        "max_goal_progress_m": 0.05358625948429108
+      },
+      {
+        "scenario_index": 40,
+        "success": true,
+        "first_success_step": 41,
+        "return": 21.704402923583984,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.004366429056972265,
+        "max_goal_progress_m": 0.11444707959890366
+      },
+      {
+        "scenario_index": 41,
+        "success": true,
+        "first_success_step": 21,
+        "return": 36.26348114013672,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.0017785521922633052,
+        "max_goal_progress_m": 0.12800253927707672
+      },
+      {
+        "scenario_index": 42,
+        "success": true,
+        "first_success_step": 26,
+        "return": 31.294023513793945,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.008394371718168259,
+        "max_goal_progress_m": 0.14455638825893402
+      },
+      {
+        "scenario_index": 43,
+        "success": true,
+        "first_success_step": 22,
+        "return": 34.910682678222656,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.0036961087025702,
+        "max_goal_progress_m": 0.1186833307147026
+      },
+      {
+        "scenario_index": 44,
+        "success": true,
+        "first_success_step": 19,
+        "return": 36.91051483154297,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.002660040743649006,
+        "max_goal_progress_m": 0.1430840790271759
+      },
+      {
+        "scenario_index": 45,
+        "success": true,
+        "first_success_step": 46,
+        "return": 15.0238037109375,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.009339914657175541,
+        "max_goal_progress_m": 0.10120746493339539
+      },
+      {
+        "scenario_index": 46,
+        "success": true,
+        "first_success_step": 17,
+        "return": 37.31803894042969,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.0028740009292960167,
+        "max_goal_progress_m": 0.14564478397369385
+      },
+      {
+        "scenario_index": 47,
+        "success": true,
+        "first_success_step": 27,
+        "return": 32.774322509765625,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.005900958552956581,
+        "max_goal_progress_m": 0.1267322301864624
+      },
+      {
+        "scenario_index": 48,
+        "success": false,
+        "first_success_step": null,
+        "return": 7.592463970184326,
+        "outcome": "no_reach_and_little_progress",
+        "success_at_end": false,
+        "min_push_distance_m": 0.033672068268060684,
+        "max_goal_progress_m": 0.012283563613891602
+      },
+      {
+        "scenario_index": 49,
+        "success": true,
+        "first_success_step": 45,
+        "return": 16.9419002532959,
+        "outcome": "success_at_end",
+        "success_at_end": true,
+        "min_push_distance_m": 0.0073408507741987705,
+        "max_goal_progress_m": 0.10762591660022736
+      }
+    ]
+  }
+}

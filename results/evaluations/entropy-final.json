@@ -1,0 +1,625 @@
+{
+  "baseline": {
+    "checkpoint": "runs/formal-ppo-baseline/final_ckpt.pt",
+    "batch_seed": 20001,
+    "n_episodes": 50,
+    "n_successful": 0,
+    "mean_return": 16.824495315551758,
+    "episodes": [
+      {
+        "scenario_index": 0,
+        "success": false,
+        "first_success_step": null,
+        "return": 19.31905174255371
+      },
+      {
+        "scenario_index": 1,
+        "success": false,
+        "first_success_step": null,
+        "return": 12.08634090423584
+      },
+      {
+        "scenario_index": 2,
+        "success": false,
+        "first_success_step": null,
+        "return": 19.607717514038086
+      },
+      {
+        "scenario_index": 3,
+        "success": false,
+        "first_success_step": null,
+        "return": 19.47181510925293
+      },
+      {
+        "scenario_index": 4,
+        "success": false,
+        "first_success_step": null,
+        "return": 13.862343788146973
+      },
+      {
+        "scenario_index": 5,
+        "success": false,
+        "first_success_step": null,
+        "return": 18.85584831237793
+      },
+      {
+        "scenario_index": 6,
+        "success": false,
+        "first_success_step": null,
+        "return": 18.9169979095459
+      },
+      {
+        "scenario_index": 7,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.072956085205078
+      },
+      {
+        "scenario_index": 8,
+        "success": false,
+        "first_success_step": null,
+        "return": 21.30182456970215
+      },
+      {
+        "scenario_index": 9,
+        "success": false,
+        "first_success_step": null,
+        "return": 12.047616958618164
+      },
+      {
+        "scenario_index": 10,
+        "success": false,
+        "first_success_step": null,
+        "return": 20.116188049316406
+      },
+      {
+        "scenario_index": 11,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.399737358093262
+      },
+      {
+        "scenario_index": 12,
+        "success": false,
+        "first_success_step": null,
+        "return": 20.420869827270508
+      },
+      {
+        "scenario_index": 13,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.670195579528809
+      },
+      {
+        "scenario_index": 14,
+        "success": false,
+        "first_success_step": null,
+        "return": 18.880332946777344
+      },
+      {
+        "scenario_index": 15,
+        "success": false,
+        "first_success_step": null,
+        "return": 14.59885311126709
+      },
+      {
+        "scenario_index": 16,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.698785781860352
+      },
+      {
+        "scenario_index": 17,
+        "success": false,
+        "first_success_step": null,
+        "return": 14.145442008972168
+      },
+      {
+        "scenario_index": 18,
+        "success": false,
+        "first_success_step": null,
+        "return": 21.909528732299805
+      },
+      {
+        "scenario_index": 19,
+        "success": false,
+        "first_success_step": null,
+        "return": 20.868755340576172
+      },
+      {
+        "scenario_index": 20,
+        "success": false,
+        "first_success_step": null,
+        "return": 16.73618507385254
+      },
+      {
+        "scenario_index": 21,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.888583183288574
+      },
+      {
+        "scenario_index": 22,
+        "success": false,
+        "first_success_step": null,
+        "return": 20.37030029296875
+      },
+      {
+        "scenario_index": 23,
+        "success": false,
+        "first_success_step": null,
+        "return": 14.477899551391602
+      },
+      {
+        "scenario_index": 24,
+        "success": false,
+        "first_success_step": null,
+        "return": 12.629717826843262
+      },
+      {
+        "scenario_index": 25,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.291497230529785
+      },
+      {
+        "scenario_index": 26,
+        "success": false,
+        "first_success_step": null,
+        "return": 13.289143562316895
+      },
+      {
+        "scenario_index": 27,
+        "success": false,
+        "first_success_step": null,
+        "return": 21.14514923095703
+      },
+      {
+        "scenario_index": 28,
+        "success": false,
+        "first_success_step": null,
+        "return": 18.831998825073242
+      },
+      {
+        "scenario_index": 29,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.609990119934082
+      },
+      {
+        "scenario_index": 30,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.41215991973877
+      },
+      {
+        "scenario_index": 31,
+        "success": false,
+        "first_success_step": null,
+        "return": 18.453351974487305
+      },
+      {
+        "scenario_index": 32,
+        "success": false,
+        "first_success_step": null,
+        "return": 20.204498291015625
+      },
+      {
+        "scenario_index": 33,
+        "success": false,
+        "first_success_step": null,
+        "return": 20.289470672607422
+      },
+      {
+        "scenario_index": 34,
+        "success": false,
+        "first_success_step": null,
+        "return": 21.214988708496094
+      },
+      {
+        "scenario_index": 35,
+        "success": false,
+        "first_success_step": null,
+        "return": 16.816360473632812
+      },
+      {
+        "scenario_index": 36,
+        "success": false,
+        "first_success_step": null,
+        "return": 16.400394439697266
+      },
+      {
+        "scenario_index": 37,
+        "success": false,
+        "first_success_step": null,
+        "return": 20.27796173095703
+      },
+      {
+        "scenario_index": 38,
+        "success": false,
+        "first_success_step": null,
+        "return": 20.197582244873047
+      },
+      {
+        "scenario_index": 39,
+        "success": false,
+        "first_success_step": null,
+        "return": 19.216079711914062
+      },
+      {
+        "scenario_index": 40,
+        "success": false,
+        "first_success_step": null,
+        "return": 19.673749923706055
+      },
+      {
+        "scenario_index": 41,
+        "success": false,
+        "first_success_step": null,
+        "return": 20.700475692749023
+      },
+      {
+        "scenario_index": 42,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.785402297973633
+      },
+      {
+        "scenario_index": 43,
+        "success": false,
+        "first_success_step": null,
+        "return": 16.681760787963867
+      },
+      {
+        "scenario_index": 44,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.773839950561523
+      },
+      {
+        "scenario_index": 45,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.53939151763916
+      },
+      {
+        "scenario_index": 46,
+        "success": false,
+        "first_success_step": null,
+        "return": 21.106487274169922
+      },
+      {
+        "scenario_index": 47,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.776126861572266
+      },
+      {
+        "scenario_index": 48,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.64018440246582
+      },
+      {
+        "scenario_index": 49,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.542854309082031
+      }
+    ]
+  },
+  "entropy": {
+    "checkpoint": "runs/formal-ppo-entropy/final_ckpt.pt",
+    "batch_seed": 20001,
+    "n_episodes": 50,
+    "n_successful": 12,
+    "mean_return": 17.350677490234375,
+    "episodes": [
+      {
+        "scenario_index": 0,
+        "success": false,
+        "first_success_step": null,
+        "return": 18.826080322265625
+      },
+      {
+        "scenario_index": 1,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.48686695098877
+      },
+      {
+        "scenario_index": 2,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.666918754577637
+      },
+      {
+        "scenario_index": 3,
+        "success": false,
+        "first_success_step": null,
+        "return": 19.721900939941406
+      },
+      {
+        "scenario_index": 4,
+        "success": false,
+        "first_success_step": null,
+        "return": 13.39177417755127
+      },
+      {
+        "scenario_index": 5,
+        "success": false,
+        "first_success_step": null,
+        "return": 19.392166137695312
+      },
+      {
+        "scenario_index": 6,
+        "success": false,
+        "first_success_step": null,
+        "return": 19.08013343811035
+      },
+      {
+        "scenario_index": 7,
+        "success": false,
+        "first_success_step": null,
+        "return": 18.229883193969727
+      },
+      {
+        "scenario_index": 8,
+        "success": false,
+        "first_success_step": null,
+        "return": 18.984880447387695
+      },
+      {
+        "scenario_index": 9,
+        "success": false,
+        "first_success_step": null,
+        "return": 13.93089771270752
+      },
+      {
+        "scenario_index": 10,
+        "success": true,
+        "first_success_step": 47,
+        "return": 20.549360275268555
+      },
+      {
+        "scenario_index": 11,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.484189987182617
+      },
+      {
+        "scenario_index": 12,
+        "success": true,
+        "first_success_step": 50,
+        "return": 21.690410614013672
+      },
+      {
+        "scenario_index": 13,
+        "success": true,
+        "first_success_step": 48,
+        "return": 17.61309051513672
+      },
+      {
+        "scenario_index": 14,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.892401695251465
+      },
+      {
+        "scenario_index": 15,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.888465881347656
+      },
+      {
+        "scenario_index": 16,
+        "success": true,
+        "first_success_step": 50,
+        "return": 17.031354904174805
+      },
+      {
+        "scenario_index": 17,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.450733184814453
+      },
+      {
+        "scenario_index": 18,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.048973083496094
+      },
+      {
+        "scenario_index": 19,
+        "success": true,
+        "first_success_step": 50,
+        "return": 16.714080810546875
+      },
+      {
+        "scenario_index": 20,
+        "success": true,
+        "first_success_step": 50,
+        "return": 18.047908782958984
+      },
+      {
+        "scenario_index": 21,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.751399993896484
+      },
+      {
+        "scenario_index": 22,
+        "success": true,
+        "first_success_step": 28,
+        "return": 33.40620422363281
+      },
+      {
+        "scenario_index": 23,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.787598609924316
+      },
+      {
+        "scenario_index": 24,
+        "success": false,
+        "first_success_step": null,
+        "return": 13.62614631652832
+      },
+      {
+        "scenario_index": 25,
+        "success": false,
+        "first_success_step": null,
+        "return": 19.291738510131836
+      },
+      {
+        "scenario_index": 26,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.893043518066406
+      },
+      {
+        "scenario_index": 27,
+        "success": false,
+        "first_success_step": null,
+        "return": 11.958895683288574
+      },
+      {
+        "scenario_index": 28,
+        "success": false,
+        "first_success_step": null,
+        "return": 18.3449649810791
+      },
+      {
+        "scenario_index": 29,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.802541732788086
+      },
+      {
+        "scenario_index": 30,
+        "success": false,
+        "first_success_step": null,
+        "return": 21.654512405395508
+      },
+      {
+        "scenario_index": 31,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.36280632019043
+      },
+      {
+        "scenario_index": 32,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.72772216796875
+      },
+      {
+        "scenario_index": 33,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.635713577270508
+      },
+      {
+        "scenario_index": 34,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.469707489013672
+      },
+      {
+        "scenario_index": 35,
+        "success": true,
+        "first_success_step": 45,
+        "return": 23.058494567871094
+      },
+      {
+        "scenario_index": 36,
+        "success": true,
+        "first_success_step": 47,
+        "return": 20.711469650268555
+      },
+      {
+        "scenario_index": 37,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.8057861328125
+      },
+      {
+        "scenario_index": 38,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.76073455810547
+      },
+      {
+        "scenario_index": 39,
+        "success": true,
+        "first_success_step": 50,
+        "return": 19.347091674804688
+      },
+      {
+        "scenario_index": 40,
+        "success": false,
+        "first_success_step": null,
+        "return": 17.375219345092773
+      },
+      {
+        "scenario_index": 41,
+        "success": true,
+        "first_success_step": 48,
+        "return": 18.64918327331543
+      },
+      {
+        "scenario_index": 42,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.119257926940918
+      },
+      {
+        "scenario_index": 43,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.663945198059082
+      },
+      {
+        "scenario_index": 44,
+        "success": false,
+        "first_success_step": null,
+        "return": 16.456127166748047
+      },
+      {
+        "scenario_index": 45,
+        "success": false,
+        "first_success_step": null,
+        "return": 14.795697212219238
+      },
+      {
+        "scenario_index": 46,
+        "success": true,
+        "first_success_step": 48,
+        "return": 21.305011749267578
+      },
+      {
+        "scenario_index": 47,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.494332313537598
+      },
+      {
+        "scenario_index": 48,
+        "success": false,
+        "first_success_step": null,
+        "return": 15.315667152404785
+      },
+      {
+        "scenario_index": 49,
+        "success": false,
+        "first_success_step": null,
+        "return": 14.840414047241211
+      }
+    ]
+  },
+  "video": {
+    "group": "entropy",
+    "scenario_index": 46,
+    "success_step": 48
+  }
+}
