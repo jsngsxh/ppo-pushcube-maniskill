@@ -1,0 +1,3 @@
+mani-skill==3.0.1
+torch==2.8.0
+pillow
